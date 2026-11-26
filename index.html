@@ -84,7 +84,7 @@ function denied(msg){
 
 async function openList(){
   let key=location.hash.slice(1);
-  if(key){try{localStorage.setItem(KK,key)}catch(e){}history.replaceState(null,'',location.pathname+location.search)}
+  if(key){try{localStorage.setItem(KK,key)}catch(e){}}
   else{try{key=localStorage.getItem(KK)||''}catch(e){}}
   if(!key)return denied('Link chưa đầy đủ. Hãy mở bằng đúng link được gửi trong nhóm cán bộ.');
   if(!window.crypto||!crypto.subtle)return denied('Trình duyệt này quá cũ. Hãy mở bằng Chrome hoặc Safari bản mới.');
